@@ -1,4 +1,4 @@
-# H&M Customer Segmentation from Purchase Behavior (DSI 313)
+# H&M Customer Segmentation from Purchase Behavior
 
 A Marketing Analytics course project (DSI 313) on how H&M customers in this dataset differ in their purchase behavior.
 
