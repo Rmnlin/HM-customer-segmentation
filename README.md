@@ -1,73 +1,74 @@
-# H&M: การแบ่งกลุ่มลูกค้าจากพฤติกรรมการซื้อ (DSI 313)
+# H&M Customer Segmentation from Purchase Behavior (DSI 313)
 
-โครงงานวิชา DSI 313 การวิเคราะห์การตลาด ศึกษาว่าลูกค้า H&M ในชุดข้อมูลมีพฤติกรรมซื้อต่างกันอย่างไร
+A Marketing Analytics course project (DSI 313) on how H&M customers in this dataset differ in their purchase behavior.
 
-- ช่วงข้อมูล: 20 ก.ย. 2018 – 22 ก.ย. 2020
-- รายการซื้อสินค้า 31,788,324 แถว, ผู้ซื้อ 1,362,281 คน, สินค้าที่ถูกซื้อ 104,547 รหัส
-- ใช้ข้อมูลครบทุกแถว ไม่สุ่มตัวอย่าง
-- หนึ่งแถวคือสินค้าที่ซื้อหนึ่งรายการ ไม่ใช่หนึ่งใบสั่งซื้อ
+- Data period: 20 Sep 2018 – 22 Sep 2020
+- 31,788,324 purchased-item rows, 1,362,281 purchasing customers, 104,547 purchased article IDs
+- All rows are used, with no sampling
+- One row is one purchased item, not one order
+- Chart labels are in Thai; each chart is explained in English below
 
-## 1. คุณภาพข้อมูล
+## 1. Data Quality
 
-| รายการตรวจ | ผล |
+| Check | Result |
 |---|---|
-| ค่าว่างในข้อมูลธุรกรรม | 0 |
-| รหัสลูกค้า / สินค้าที่เชื่อมไม่ได้ | 0 / 0 |
-| วันที่/ราคาที่อ่านไม่ได้ หรือราคา ≤ 0 | 0 |
-| อายุลูกค้าหาย | 15,861 คน (1.16%) |
-| `FN` / `Active` ว่าง | 65.24% / 66.15% (ไม่ตีความเป็นสถานะลูกค้า) |
-| แถวซ้ำส่วนเกิน | 2,974,905 แถว (เก็บไว้ เพราะอาจเป็นการซื้อหลายชิ้น) |
+| Missing values in transaction data | 0 |
+| Unmatched customer / article IDs | 0 / 0 |
+| Unreadable dates or prices, or price ≤ 0 | 0 |
+| Missing customer age | 15,861 customers (1.16%) |
+| Blank `FN` / `Active` | 65.24% / 66.15% (not interpreted as customer status) |
+| Excess exact-duplicate rows | 2,974,905 rows (kept, as they may be multiple units) |
 
-## 2. ภาพรวมการซื้อ
+## 2. Purchase Overview
 
-### รายการซื้อและผู้ซื้อรายเดือน
-![รายการซื้อและผู้ซื้อรายเดือน](output/eda/monthly.png)
+### Monthly purchases and buyers
+![Monthly purchased items and unique buyers](output/eda/monthly.png)
 
-เดือนที่มีรายการซื้อสูงสุดคือ มิ.ย. 2019 (1.91 ล้านแถว) เดือนแรกและเดือนสุดท้ายมีข้อมูลไม่เต็มเดือน
+Purchases peak in June 2019 (1.91 million rows). The first and last months are partial.
 
-### ประเภทสินค้าที่ซื้อสูงสุด
-![10 ประเภทสินค้าที่ซื้อสูงสุด](output/eda/top_product_types.png)
+### Top product types
+![Top 10 product types](output/eda/top_product_types.png)
 
-Trousers อันดับหนึ่ง คิดเป็น 13.3% ของรายการซื้อ
+Trousers rank first, at 13.3% of purchased-item rows.
 
-### จำนวนวันซื้อต่อคน
-![จำนวนวันซื้อต่อคน](output/eda/purchase_days.png)
+### Purchase days per customer
+![Distinct purchase days per customer](output/eda/purchase_days.png)
 
-32.9% ซื้อเพียงวันเดียว และ 34.4% ซื้อตั้งแต่ 6 วันขึ้นไป
+32.9% of customers bought on only one day, and 34.4% bought on six or more days.
 
-## 3. EDA เชิงลึก
+## 3. Deeper Exploration
 
-### ระยะจากวันซื้อแรกถึงวันซื้อที่ 2
-![ระยะจากวันซื้อแรกถึงวันซื้อที่ 2](output/eda_deep_dive/p26_1_gap_hist.png)
+### Time from first to second purchase day
+![Days from first to second purchase day](output/eda_deep_dive/p26_1_gap_hist.png)
 
-มัธยฐาน 44 วัน นับเฉพาะลูกค้าที่มีวันซื้อที่ 2 (กราฟแสดงถึง 180 วัน)
+The median is 44 days, among customers who have a second purchase day (the chart shows up to 180 days).
 
-| ภายใน | สัดส่วนที่กลับมาซื้อ |
+| Within | Share who returned |
 |---|---:|
-| 30 วัน | 28.1% |
-| 60 วัน | 39.6% |
-| 90 วัน | 47.1% |
+| 30 days | 28.1% |
+| 60 days | 39.6% |
+| 90 days | 47.1% |
 
-ตารางนับเฉพาะลูกค้าที่มีระยะติดตามครบตามช่วงนั้น
+The table counts only customers with a complete follow-up window.
 
-### ช่องทางการซื้อ
-![สัดส่วนช่องทางการซื้อ](output/eda_deep_dive/p26_2_channels.png)
+### Sales channels
+![Share by sales channel](output/eda_deep_dive/p26_2_channels.png)
 
-รายงานเป็นรหัส เพราะยังไม่มีหลักฐานว่ารหัสใดคือออนไลน์หรือหน้าร้าน
+Channels are reported by code, because nothing confirms which code is online or in-store.
 
-### อายุกับจำนวนวันซื้อ
-![วันซื้อเฉลี่ยตามช่วงอายุ](output/eda_deep_dive/p26_3_age.png)
+### Age and purchase days
+![Average purchase days by age group](output/eda_deep_dive/p26_3_age.png)
 
-กลุ่มอายุ 25–34 ปีมีวันซื้อเฉลี่ยสูงสุด (7.5 วันต่อคน) กราฟไม่รวมผู้ที่ไม่ระบุอายุ
+Ages 25–34 have the highest average (7.5 purchase days per customer). Customers with no age are excluded.
 
-### ราคาตามกลุ่มสินค้า
-![ราคาตามกลุ่มสินค้า](output/eda_deep_dive/p26_4_price.png)
+### Price by product group
+![Price by product group](output/eda_deep_dive/p26_4_price.png)
 
-ราคาเป็นหน่วยของชุดข้อมูล ยังไม่ทราบสกุลเงิน
+Prices are in the dataset's own units; the currency is unknown.
 
-### หมวดที่ซื้อครั้งที่ 1 → ครั้งที่ 2
+### Category on first purchase day → second purchase day
 
-| วันซื้อแรก | วันซื้อที่ 2 | ลูกค้า (คน) |
+| First purchase day | Second purchase day | Customers |
 |---|---|---:|
 | Trousers | Trousers | 102,670 |
 | Sweater | Sweater | 78,026 |
@@ -75,17 +76,17 @@ Trousers อันดับหนึ่ง คิดเป็น 13.3% ของ
 | Trousers | Sweater | 57,594 |
 | Dress | Dress | 47,425 |
 
-## 4. RFM และการกลับมาซื้อ
+## 4. RFM and Repeat Purchase
 
-- **R** จำนวนวันจากวันซื้อล่าสุดถึงวันอ้างอิง
-- **F** จำนวนวันซื้อที่ไม่ซ้ำ
-- **M** ผลรวม price
+- **R (Recency):** days from the last purchase to the reference date
+- **F (Frequency):** number of distinct purchase days
+- **M (Monetary):** total price
 
-ให้คะแนน 1–5 แล้วแบ่งเป็น 6 กลุ่ม เกณฑ์อยู่ใน [`scripts/rfm_numbers.py`](scripts/rfm_numbers.py)
+Customers are scored 1–5 and grouped into six segments. The rules are in [`scripts/rfm_numbers.py`](scripts/rfm_numbers.py).
 
-การทดสอบ holdout สร้างกลุ่มจากข้อมูลถึง 22 มิ.ย. 2020 แล้ววัดช่วง 23 มิ.ย. – 22 ก.ย. 2020
+For the holdout test, segments are built from data up to 22 Jun 2020 and evaluated on 23 Jun – 22 Sep 2020.
 
-| กลุ่ม | ลูกค้า (คน) | กลับมาซื้อ | สัดส่วนมูลค่าในช่วงทดสอบ |
+| Segment | Customers | Returned | Share of holdout spend |
 |---|---:|---:|---:|
 | Champions | 295,380 | 75.5% | 64.9% |
 | Loyal / active | 297,377 | 45.3% | 21.2% |
@@ -94,14 +95,13 @@ Trousers อันดับหนึ่ง คิดเป็น 13.3% ของ
 | Middle | 194,889 | 15.8% | 4.2% |
 | Hibernating | 335,139 | 7.3% | 3.2% |
 
-![ผล RFM ในช่วงทดสอบ](output/rfm_charts/rfm_holdout.png)
+![RFM holdout results: return rate, and share of customers vs share of spend](output/rfm_charts/rfm_holdout.png)
 
-Champions เป็น 22.9% ของลูกค้า แต่คิดเป็น 64.9% ของยอดซื้อในช่วงทดสอบ
+Champions are 22.9% of customers but account for 64.9% of spend in the holdout period.
 
+### CLV proxy (value over the next 90 days)
 
-### CLV proxy (มูลค่า 90 วันถัดไป)
-
-| กลุ่ม | สัดส่วนยอดซื้อ | เฉลี่ยต่อคน (price) |
+| Segment | Share of spend | Average per customer (price) |
 |---|---:|---:|
 | Champions | 64.9% | 0.213 |
 | Loyal / active | 21.2% | 0.069 |
@@ -110,26 +110,26 @@ Champions เป็น 22.9% ของลูกค้า แต่คิดเ�
 | Middle | 4.2% | 0.021 |
 | Hibernating | 3.2% | 0.009 |
 
-Champions และ Loyal / active รวมเป็น 86.1% ของยอดซื้อในช่วง 23 มิ.ย. – 22 ก.ย. 2020 ค่าเฉลี่ยต่อคนคิดจากลูกค้าทุกคนในกลุ่ม รวมคนที่ไม่กลับมาซื้อ
+Champions and Loyal / active together account for 86.1% of spend between 23 Jun and 22 Sep 2020. Averages include every customer in the segment, including those who did not return.
 
-ค่านี้ใช้จัดอันดับกลุ่มลูกค้า ไม่ใช่รายได้หรือกำไรตลอดอายุลูกค้า เพราะข้อมูลไม่มีต้นทุนและสกุลเงิน
+This value is for ranking segments. It is not lifetime revenue or profit, because the data has no cost or currency.
 
-### Cohort รายเดือน
-![Cohort รายเดือน](output/rfm_charts/p31_4_cohort.png)
+### Monthly cohorts
+![Monthly cohort retention](output/rfm_charts/p31_4_cohort.png)
 
-แสดง cohort แบบเดือนเว้นเดือน ก.ย. 2020 มีข้อมูลถึงวันที่ 22 ช่องท้ายของแต่ละแถวจึงต่ำกว่าเดือนเต็ม
+Every other cohort is shown. September 2020 has data only up to the 22nd, so the last cell of each row is lower than a full month would be.
 
-## ข้อจำกัด
+## Limitations
 
-- ชุดข้อมูลไม่มีคอลัมน์ประเทศ จึงไม่ใช้เป็นตัวแทนลูกค้าไทย
-- ไม่มีต้นทุน กำไร สกุลเงิน หรือเลขใบสั่งซื้อ
-- ผลเป็นความสัมพันธ์ ไม่ใช่เหตุและผล และยังไม่ได้ทดลองแคมเปญจริง
+- The dataset has no country column, so it does not represent Thai customers.
+- There is no cost, profit, currency or order ID.
+- The results are associations, not causes, and no campaign has been tested.
 
-## วิธีรัน
+## How to Run
 
-ข้อมูลดิบไม่ได้อยู่ใน repo ดาวน์โหลด `articles.csv`, `customers.csv` และ `transactions_train.csv` จาก [mirror ของ Microsoft](https://huggingface.co/datasets/microsoft/hnm-search-data/tree/ac68fe6c5372c7f0bbfe0b7a6510f9e17addc81f/data/raw) แล้ววางใน `data/raw/` ต้นฉบับอยู่บน [Kaggle](https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/data)
+Raw data is not in this repository. Download `articles.csv`, `customers.csv` and `transactions_train.csv` from the [Microsoft mirror](https://huggingface.co/datasets/microsoft/hnm-search-data/tree/ac68fe6c5372c7f0bbfe0b7a6510f9e17addc81f/data/raw) and place them in `data/raw/`. The original is on [Kaggle](https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/data).
 
-ใช้ Python 3.11 ขึ้นไป
+Requires Python 3.11 or later.
 
 ```bash
 python -m venv .venv
