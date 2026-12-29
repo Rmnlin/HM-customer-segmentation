@@ -25,7 +25,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 OUT = ROOT / 'output/numbers'
-CH = ROOT / 'output/charts_p31'
+CH = ROOT / 'output/rfm_charts'
 DASH = ROOT / 'output/dashboard'
 for p in (OUT, CH, DASH):
     p.mkdir(parents=True, exist_ok=True)

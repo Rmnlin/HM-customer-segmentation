@@ -9,7 +9,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 NUM = ROOT / 'output/numbers'
-OUT = ROOT / 'output/charts_p26'
+OUT = ROOT / 'output/eda_deep_dive'
 OUT.mkdir(parents=True, exist_ok=True)
 
 RED, DARK, PINK, GREY, INK = '#e50010', '#b71932', '#f6d6d8', '#c9c3bb', '#1a1817'
