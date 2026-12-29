@@ -1,0 +1,23 @@
+{
+  "source": "https://huggingface.co/datasets/microsoft/hnm-search-data",
+  "revision": "ac68fe6c5372c7f0bbfe0b7a6510f9e17addc81f",
+  "verified_at_utc": "2026-10-11T07:26:35.136602+00:00",
+  "files": [
+    {
+      "file": "articles.csv",
+      "bytes": 36127865,
+      "sha256": "25f21882053517f7684ea43f524225a9481a7bb9aab9cf0abfc7fe8c4576a72b"
+    },
+    {
+      "file": "customers.csv",
+      "bytes": 207135859,
+      "sha256": "abf3450c37ee1c16124e0d3379371153f5371148742efdcfe44c97c0445df6b2"
+    },
+    {
+      "file": "transactions_train.csv",
+      "bytes": 3488002253,
+      "sha256": "fff5e3b35c1b26016aa0bf2231be9525bc766eed32c94f1653420b465aef84fa"
+    }
+  ],
+  "note": "Hugging Face mirror referenced as S11; checksum verifies mirror bytes, not equivalence to Kaggle."
+}

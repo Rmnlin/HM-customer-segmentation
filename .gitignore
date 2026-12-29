@@ -1,0 +1,10 @@
+.venv/
+data/raw/
+data/*.duckdb*
+data/duckdb_tmp/
+__pycache__/
+.chart-data-*/
+.DS_Store
+output/dashboard/customer_summary.csv
+node_modules/
+output/eda/.mplconfig/

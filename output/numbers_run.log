@@ -1,0 +1,379 @@
+{
+  "rows": 31788324,
+  "purchase_days_total": 9080179,
+  "buyers": 1362281,
+  "gap_first_to_second_day": {
+    "median_gap_days": 44.0,
+    "q1_gap_days": 13.0,
+    "q3_gap_days": 120.0,
+    "customers_with_2nd_day": 914308
+  },
+  "return_within_30d": {
+    "eligible": 1338029,
+    "returned": 376347,
+    "pct": 28.1
+  },
+  "return_within_60d": {
+    "eligible": 1316521,
+    "returned": 521714,
+    "pct": 39.6
+  },
+  "return_within_90d": {
+    "eligible": 1291147,
+    "returned": 607798,
+    "pct": 47.1
+  },
+  "channels": [
+    {
+      "sales_channel_id": 1,
+      "rows": 9408462,
+      "pct": 29.6
+    },
+    {
+      "sales_channel_id": 2,
+      "rows": 22379862,
+      "pct": 70.4
+    }
+  ],
+  "age_bands": [
+    {
+      "band": "16-24",
+      "buyers": 353827,
+      "pct_buyers": 26.0,
+      "mean_purchase_days": 5.97,
+      "median_purchase_days": 3.0
+    },
+    {
+      "band": "25-34",
+      "buyers": 391009,
+      "pct_buyers": 28.7,
+      "mean_purchase_days": 7.49,
+      "median_purchase_days": 4.0
+    },
+    {
+      "band": "35-44",
+      "buyers": 167950,
+      "pct_buyers": 12.3,
+      "mean_purchase_days": 6.25,
+      "median_purchase_days": 2.0
+    },
+    {
+      "band": "45-54",
+      "buyers": 252409,
+      "pct_buyers": 18.5,
+      "mean_purchase_days": 7.06,
+      "median_purchase_days": 3.0
+    },
+    {
+      "band": "55-64",
+      "buyers": 138099,
+      "pct_buyers": 10.1,
+      "mean_purchase_days": 6.69,
+      "median_purchase_days": 3.0
+    },
+    {
+      "band": "65+",
+      "buyers": 43226,
+      "pct_buyers": 3.2,
+      "mean_purchase_days": 5.56,
+      "median_purchase_days": 2.0
+    },
+    {
+      "band": "ไม่ระบุ",
+      "buyers": 15761,
+      "pct_buyers": 1.2,
+      "mean_purchase_days": 2.95,
+      "median_purchase_days": 1.0
+    }
+  ],
+  "price_by_group": [
+    {
+      "product_group_name": "Shoes",
+      "rows": 745521,
+      "median_price": 0.033881355932203386,
+      "q1": 0.022016949152542376,
+      "q3": 0.050830508474576264
+    },
+    {
+      "product_group_name": "Garment Full body",
+      "rows": 3552470,
+      "median_price": 0.033881355932203386,
+      "q1": 0.023711864406779665,
+      "q3": 0.0457457627118644
+    },
+    {
+      "product_group_name": "Garment Lower body",
+      "rows": 7046054,
+      "median_price": 0.033220338983050844,
+      "q1": 0.022016949152542376,
+      "q3": 0.042355932203389825
+    },
+    {
+      "product_group_name": "Unknown",
+      "rows": 97040,
+      "median_price": 0.025406779661016947,
+      "q1": 0.021338983050847457,
+      "q3": 0.03305084745762712
+    },
+    {
+      "product_group_name": "Nightwear",
+      "rows": 348180,
+      "median_price": 0.025406779661016947,
+      "q1": 0.016932203389830508,
+      "q3": 0.033881355932203386
+    },
+    {
+      "product_group_name": "Swimwear",
+      "rows": 2579222,
+      "median_price": 0.022016949152542376,
+      "q1": 0.016932203389830508,
+      "q3": 0.025406779661016947
+    },
+    {
+      "product_group_name": "Garment Upper body",
+      "rows": 12552755,
+      "median_price": 0.022016949152542376,
+      "q1": 0.013542372881355931,
+      "q3": 0.033881355932203386
+    },
+    {
+      "product_group_name": "Underwear",
+      "rows": 2565858,
+      "median_price": 0.020847457627118645,
+      "q1": 0.014576271186440677,
+      "q3": 0.025406779661016947
+    },
+    {
+      "product_group_name": "Accessories",
+      "rows": 1599593,
+      "median_price": 0.013542372881355931,
+      "q1": 0.008457627118644067,
+      "q3": 0.017610169491525426
+    },
+    {
+      "product_group_name": "Socks & Tights",
+      "rows": 685712,
+      "median_price": 0.012186440677966101,
+      "q1": 0.007372881355932203,
+      "q3": 0.013542372881355931
+    }
+  ],
+  "lowest_mean_price_month": {
+    "month": "2019-07",
+    "rows": 1807494,
+    "mean_price": 0.022344267462499543,
+    "median_price": 0.016932203389830508
+  },
+  "highest_rows_month": {
+    "month": "2019-06",
+    "rows": 1906202,
+    "mean_price": 0.025521124132884536,
+    "median_price": 0.022864406779661017
+  },
+  "pairs_top_all": [
+    {
+      "first_type": "Trousers",
+      "second_type": "Trousers",
+      "customers": 102670
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "Sweater",
+      "customers": 78026
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "Trousers",
+      "customers": 68634
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Sweater",
+      "customers": 57594
+    },
+    {
+      "first_type": "Dress",
+      "second_type": "Dress",
+      "customers": 47425
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Dress",
+      "customers": 42544
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "Dress",
+      "customers": 38434
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "T-shirt",
+      "customers": 37687
+    },
+    {
+      "first_type": "Dress",
+      "second_type": "Trousers",
+      "customers": 36398
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "T-shirt",
+      "customers": 35688
+    },
+    {
+      "first_type": "T-shirt",
+      "second_type": "Trousers",
+      "customers": 35281
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Top",
+      "customers": 31764
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "Top",
+      "customers": 30560
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Blouse",
+      "customers": 30034
+    },
+    {
+      "first_type": "Top",
+      "second_type": "Trousers",
+      "customers": 29682
+    }
+  ],
+  "pairs_top_cross": [
+    {
+      "first_type": "Sweater",
+      "second_type": "Trousers",
+      "customers": 68634
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Sweater",
+      "customers": 57594
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Dress",
+      "customers": 42544
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "Dress",
+      "customers": 38434
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "T-shirt",
+      "customers": 37687
+    },
+    {
+      "first_type": "Dress",
+      "second_type": "Trousers",
+      "customers": 36398
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "T-shirt",
+      "customers": 35688
+    },
+    {
+      "first_type": "T-shirt",
+      "second_type": "Trousers",
+      "customers": 35281
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Top",
+      "customers": 31764
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "Top",
+      "customers": 30560
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Blouse",
+      "customers": 30034
+    },
+    {
+      "first_type": "Top",
+      "second_type": "Trousers",
+      "customers": 29682
+    },
+    {
+      "first_type": "Blouse",
+      "second_type": "Trousers",
+      "customers": 29316
+    },
+    {
+      "first_type": "Sweater",
+      "second_type": "Blouse",
+      "customers": 28345
+    },
+    {
+      "first_type": "T-shirt",
+      "second_type": "Sweater",
+      "customers": 27698
+    }
+  ],
+  "pairs_from_trousers": [
+    {
+      "first_type": "Trousers",
+      "second_type": "Sweater",
+      "customers": 57594
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Dress",
+      "customers": 42544
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "T-shirt",
+      "customers": 37687
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Top",
+      "customers": 31764
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Blouse",
+      "customers": 30034
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Vest top",
+      "customers": 21752
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Bra",
+      "customers": 19944
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Shirt",
+      "customers": 17372
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Underwear bottom",
+      "customers": 16178
+    },
+    {
+      "first_type": "Trousers",
+      "second_type": "Skirt",
+      "customers": 16176
+    }
+  ]
+}

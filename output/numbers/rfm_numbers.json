@@ -1,0 +1,152 @@
+{
+  "full_counts": [
+    {
+      "segment": "Champions",
+      "n": 333802
+    },
+    {
+      "segment": "At risk high-value",
+      "n": 67483
+    },
+    {
+      "segment": "Loyal / active",
+      "n": 296213
+    },
+    {
+      "segment": "New / promising",
+      "n": 82605
+    },
+    {
+      "segment": "Middle",
+      "n": 224618
+    },
+    {
+      "segment": "Hibernating",
+      "n": 357560
+    }
+  ],
+  "holdout": [
+    {
+      "segment": "Champions",
+      "customers": 295380,
+      "returned": 223110,
+      "return_pct": 75.5,
+      "future_value": 63039.620728813155,
+      "value_per_customer": 0.21341871734312803,
+      "value_share_pct": 64.9
+    },
+    {
+      "segment": "At risk high-value",
+      "customers": 65947,
+      "returned": 20543,
+      "return_pct": 31.2,
+      "future_value": 3138.716728813559,
+      "value_per_customer": 0.04759453392593384,
+      "value_share_pct": 3.2
+    },
+    {
+      "segment": "Loyal / active",
+      "customers": 297377,
+      "returned": 134632,
+      "return_pct": 45.3,
+      "future_value": 20601.90016949153,
+      "value_per_customer": 0.06927872757305216,
+      "value_share_pct": 21.2
+    },
+    {
+      "segment": "New / promising",
+      "customers": 99364,
+      "returned": 22566,
+      "return_pct": 22.7,
+      "future_value": 3101.973338983051,
+      "value_per_customer": 0.031218281661195713,
+      "value_share_pct": 3.2
+    },
+    {
+      "segment": "Middle",
+      "customers": 194889,
+      "returned": 30775,
+      "return_pct": 15.8,
+      "future_value": 4076.4719491525416,
+      "value_per_customer": 0.020916890892521085,
+      "value_share_pct": 4.2
+    },
+    {
+      "segment": "Hibernating",
+      "customers": 335139,
+      "returned": 24532,
+      "return_pct": 7.3,
+      "future_value": 3150.5052542372828,
+      "value_per_customer": 0.00940059275177548,
+      "value_share_pct": 3.2
+    }
+  ],
+  "holdout_overall": {
+    "customers": 1288096,
+    "returned": 456158
+  },
+  "price_by_segment": [
+    {
+      "segment": "Champions",
+      "median_price": 0.025406779661016947,
+      "mean_price": 0.028064576232651108
+    },
+    {
+      "segment": "At risk high-value",
+      "median_price": 0.025406779661016947,
+      "mean_price": 0.02761595450927511
+    },
+    {
+      "segment": "Loyal / active",
+      "median_price": 0.025406779661016947,
+      "mean_price": 0.027329853125026043
+    },
+    {
+      "segment": "New / promising",
+      "median_price": 0.022864406779661017,
+      "mean_price": 0.026530231303810273
+    },
+    {
+      "segment": "Middle",
+      "median_price": 0.025406779661016947,
+      "mean_price": 0.027578918525837104
+    },
+    {
+      "segment": "Hibernating",
+      "median_price": 0.02288135593220339,
+      "mean_price": 0.0272756310658534
+    }
+  ],
+  "low_tier_by_segment": [
+    {
+      "segment": "Champions",
+      "low_pct": 36.1,
+      "high_pct": 27.3
+    },
+    {
+      "segment": "At risk high-value",
+      "low_pct": 37.6,
+      "high_pct": 26.0
+    },
+    {
+      "segment": "Loyal / active",
+      "low_pct": 35.1,
+      "high_pct": 27.3
+    },
+    {
+      "segment": "New / promising",
+      "low_pct": 35.5,
+      "high_pct": 27.3
+    },
+    {
+      "segment": "Middle",
+      "low_pct": 34.9,
+      "high_pct": 27.9
+    },
+    {
+      "segment": "Hibernating",
+      "low_pct": 38.2,
+      "high_pct": 26.2
+    }
+  ]
+}

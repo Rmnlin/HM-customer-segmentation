@@ -1,0 +1,1003 @@
+{
+  "counts": {
+    "tx": 31788324,
+    "customers": 1371980,
+    "articles": 105542
+  },
+  "overview": {
+    "transaction_rows": 31788324,
+    "purchasing_customers": 1362281,
+    "purchased_articles": 104547,
+    "first_date": "2018-09-20",
+    "last_date": "2020-09-22",
+    "invalid_dates": 0,
+    "invalid_prices": 0,
+    "nonpositive_prices": 0,
+    "min_price": 1.694915254237288e-05,
+    "max_price": 0.5915254237288136,
+    "price_quantiles": [
+      0.015813559322033897,
+      0.025406779661016947,
+      0.033881355932203386,
+      0.10022033898305084
+    ]
+  },
+  "ages": {
+    "missing_age": 15861,
+    "invalid_age": 0,
+    "min_age": 16,
+    "max_age": 99,
+    "age_outside_0_120": 0
+  },
+  "joins": {
+    "rows_after_left_join": 31788324,
+    "unmatched_customer_rows": 0,
+    "unmatched_article_rows": 0
+  },
+  "dimension_key_issues": {
+    "customers": 0,
+    "articles": 0
+  },
+  "duplicates": {
+    "duplicate_excess_rows": 2974905,
+    "duplicate_groups": 2543908
+  },
+  "purchase_days": {
+    "repeat_day_customers": 914308,
+    "median_purchase_days": 3.0,
+    "max_purchase_days": 427
+  },
+  "missing": [
+    {
+      "table": "tx",
+      "column": "t_dat",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "tx",
+      "column": "customer_id",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "tx",
+      "column": "article_id",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "tx",
+      "column": "price",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "tx",
+      "column": "sales_channel_id",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "customers",
+      "column": "customer_id",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "customers",
+      "column": "FN",
+      "missing": 895050,
+      "missing_pct": 65.23783145526903
+    },
+    {
+      "table": "customers",
+      "column": "Active",
+      "missing": 907576,
+      "missing_pct": 66.15081852505139
+    },
+    {
+      "table": "customers",
+      "column": "club_member_status",
+      "missing": 6062,
+      "missing_pct": 0.441843175556495
+    },
+    {
+      "table": "customers",
+      "column": "fashion_news_frequency",
+      "missing": 16009,
+      "missing_pct": 1.1668537442236768
+    },
+    {
+      "table": "customers",
+      "column": "age",
+      "missing": 15861,
+      "missing_pct": 1.1560664149623172
+    },
+    {
+      "table": "customers",
+      "column": "postal_code",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "article_id",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "product_code",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "prod_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "product_type_no",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "product_type_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "product_group_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "graphical_appearance_no",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "graphical_appearance_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "colour_group_code",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "colour_group_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "perceived_colour_value_id",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "perceived_colour_value_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "perceived_colour_master_id",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "perceived_colour_master_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "department_no",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "department_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "index_code",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "index_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "index_group_no",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "index_group_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "section_no",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "section_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "garment_group_no",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "garment_group_name",
+      "missing": 0,
+      "missing_pct": 0.0
+    },
+    {
+      "table": "articles",
+      "column": "detail_desc",
+      "missing": 416,
+      "missing_pct": 0.3941558810710428
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2018-09",
+      "transaction_rows": 594776,
+      "purchasing_customers": 140340,
+      "first_observed_date": "2018-09-20",
+      "last_observed_date": "2018-09-30"
+    },
+    {
+      "month": "2018-10",
+      "transaction_rows": 1397040,
+      "purchasing_customers": 274220,
+      "first_observed_date": "2018-10-01",
+      "last_observed_date": "2018-10-31"
+    },
+    {
+      "month": "2018-11",
+      "transaction_rows": 1270619,
+      "purchasing_customers": 274207,
+      "first_observed_date": "2018-11-01",
+      "last_observed_date": "2018-11-30"
+    },
+    {
+      "month": "2018-12",
+      "transaction_rows": 1148827,
+      "purchasing_customers": 254059,
+      "first_observed_date": "2018-12-01",
+      "last_observed_date": "2018-12-31"
+    },
+    {
+      "month": "2019-01",
+      "transaction_rows": 1263471,
+      "purchasing_customers": 242024,
+      "first_observed_date": "2019-01-01",
+      "last_observed_date": "2019-01-31"
+    },
+    {
+      "month": "2019-02",
+      "transaction_rows": 1152412,
+      "purchasing_customers": 238992,
+      "first_observed_date": "2019-02-01",
+      "last_observed_date": "2019-02-28"
+    },
+    {
+      "month": "2019-03",
+      "transaction_rows": 1286750,
+      "purchasing_customers": 244166,
+      "first_observed_date": "2019-03-01",
+      "last_observed_date": "2019-03-31"
+    },
+    {
+      "month": "2019-04",
+      "transaction_rows": 1476454,
+      "purchasing_customers": 260875,
+      "first_observed_date": "2019-04-01",
+      "last_observed_date": "2019-04-30"
+    },
+    {
+      "month": "2019-05",
+      "transaction_rows": 1560319,
+      "purchasing_customers": 271554,
+      "first_observed_date": "2019-05-01",
+      "last_observed_date": "2019-05-31"
+    },
+    {
+      "month": "2019-06",
+      "transaction_rows": 1906202,
+      "purchasing_customers": 305190,
+      "first_observed_date": "2019-06-01",
+      "last_observed_date": "2019-06-30"
+    },
+    {
+      "month": "2019-07",
+      "transaction_rows": 1807494,
+      "purchasing_customers": 296683,
+      "first_observed_date": "2019-07-01",
+      "last_observed_date": "2019-07-31"
+    },
+    {
+      "month": "2019-08",
+      "transaction_rows": 1253530,
+      "purchasing_customers": 234891,
+      "first_observed_date": "2019-08-01",
+      "last_observed_date": "2019-08-31"
+    },
+    {
+      "month": "2019-09",
+      "transaction_rows": 1227178,
+      "purchasing_customers": 244046,
+      "first_observed_date": "2019-09-01",
+      "last_observed_date": "2019-09-30"
+    },
+    {
+      "month": "2019-10",
+      "transaction_rows": 1146772,
+      "purchasing_customers": 254146,
+      "first_observed_date": "2019-10-01",
+      "last_observed_date": "2019-10-31"
+    },
+    {
+      "month": "2019-11",
+      "transaction_rows": 1198033,
+      "purchasing_customers": 270069,
+      "first_observed_date": "2019-11-01",
+      "last_observed_date": "2019-11-30"
+    },
+    {
+      "month": "2019-12",
+      "transaction_rows": 1118315,
+      "purchasing_customers": 262250,
+      "first_observed_date": "2019-12-01",
+      "last_observed_date": "2019-12-31"
+    },
+    {
+      "month": "2020-01",
+      "transaction_rows": 1076354,
+      "purchasing_customers": 231018,
+      "first_observed_date": "2020-01-01",
+      "last_observed_date": "2020-01-31"
+    },
+    {
+      "month": "2020-02",
+      "transaction_rows": 1001859,
+      "purchasing_customers": 226853,
+      "first_observed_date": "2020-02-01",
+      "last_observed_date": "2020-02-29"
+    },
+    {
+      "month": "2020-03",
+      "transaction_rows": 1047752,
+      "purchasing_customers": 212243,
+      "first_observed_date": "2020-03-01",
+      "last_observed_date": "2020-03-31"
+    },
+    {
+      "month": "2020-04",
+      "transaction_rows": 1340882,
+      "purchasing_customers": 228713,
+      "first_observed_date": "2020-04-01",
+      "last_observed_date": "2020-04-30"
+    },
+    {
+      "month": "2020-05",
+      "transaction_rows": 1361815,
+      "purchasing_customers": 247187,
+      "first_observed_date": "2020-05-01",
+      "last_observed_date": "2020-05-31"
+    },
+    {
+      "month": "2020-06",
+      "transaction_rows": 1764507,
+      "purchasing_customers": 305018,
+      "first_observed_date": "2020-06-01",
+      "last_observed_date": "2020-06-30"
+    },
+    {
+      "month": "2020-07",
+      "transaction_rows": 1351502,
+      "purchasing_customers": 267924,
+      "first_observed_date": "2020-07-01",
+      "last_observed_date": "2020-07-31"
+    },
+    {
+      "month": "2020-08",
+      "transaction_rows": 1237192,
+      "purchasing_customers": 254163,
+      "first_observed_date": "2020-08-01",
+      "last_observed_date": "2020-08-31"
+    },
+    {
+      "month": "2020-09",
+      "transaction_rows": 798269,
+      "purchasing_customers": 189510,
+      "first_observed_date": "2020-09-01",
+      "last_observed_date": "2020-09-22"
+    }
+  ],
+  "products": [
+    {
+      "product_type": "Trousers",
+      "transaction_rows": 4217017
+    },
+    {
+      "product_type": "Dress",
+      "transaction_rows": 3238428
+    },
+    {
+      "product_type": "Sweater",
+      "transaction_rows": 2783274
+    },
+    {
+      "product_type": "T-shirt",
+      "transaction_rows": 2203750
+    },
+    {
+      "product_type": "Top",
+      "transaction_rows": 1583408
+    },
+    {
+      "product_type": "Blouse",
+      "transaction_rows": 1504868
+    },
+    {
+      "product_type": "Vest top",
+      "transaction_rows": 1414101
+    },
+    {
+      "product_type": "Bra",
+      "transaction_rows": 1335233
+    },
+    {
+      "product_type": "Shorts",
+      "transaction_rows": 1152513
+    },
+    {
+      "product_type": "Bikini top",
+      "transaction_rows": 1126202
+    },
+    {
+      "product_type": "Swimwear bottom",
+      "transaction_rows": 1104248
+    },
+    {
+      "product_type": "Underwear bottom",
+      "transaction_rows": 1068189
+    },
+    {
+      "product_type": "Skirt",
+      "transaction_rows": 934338
+    },
+    {
+      "product_type": "Shirt",
+      "transaction_rows": 787894
+    },
+    {
+      "product_type": "Leggings/Tights",
+      "transaction_rows": 734235
+    },
+    {
+      "product_type": "Jacket",
+      "transaction_rows": 600157
+    },
+    {
+      "product_type": "Socks",
+      "transaction_rows": 483460
+    },
+    {
+      "product_type": "Hoodie",
+      "transaction_rows": 483414
+    },
+    {
+      "product_type": "Blazer",
+      "transaction_rows": 448127
+    },
+    {
+      "product_type": "Cardigan",
+      "transaction_rows": 380169
+    },
+    {
+      "product_type": "Swimsuit",
+      "transaction_rows": 285936
+    },
+    {
+      "product_type": "Jumpsuit/Playsuit",
+      "transaction_rows": 227677
+    },
+    {
+      "product_type": "Bag",
+      "transaction_rows": 218895
+    },
+    {
+      "product_type": "Belt",
+      "transaction_rows": 202433
+    },
+    {
+      "product_type": "Underwear Tights",
+      "transaction_rows": 201930
+    },
+    {
+      "product_type": "Pyjama set",
+      "transaction_rows": 192270
+    },
+    {
+      "product_type": "Boots",
+      "transaction_rows": 182917
+    },
+    {
+      "product_type": "Earring",
+      "transaction_rows": 175562
+    },
+    {
+      "product_type": "Scarf",
+      "transaction_rows": 156517
+    },
+    {
+      "product_type": "Bodysuit",
+      "transaction_rows": 138346
+    },
+    {
+      "product_type": "Necklace",
+      "transaction_rows": 131691
+    },
+    {
+      "product_type": "Sandals",
+      "transaction_rows": 125291
+    },
+    {
+      "product_type": "Sneakers",
+      "transaction_rows": 124335
+    },
+    {
+      "product_type": "Coat",
+      "transaction_rows": 120502
+    },
+    {
+      "product_type": "Sunglasses",
+      "transaction_rows": 117574
+    },
+    {
+      "product_type": "Unknown",
+      "transaction_rows": 97040
+    },
+    {
+      "product_type": "Pyjama bottom",
+      "transaction_rows": 95739
+    },
+    {
+      "product_type": "Other accessories",
+      "transaction_rows": 92879
+    },
+    {
+      "product_type": "Hair/alice band",
+      "transaction_rows": 90696
+    },
+    {
+      "product_type": "Polo shirt",
+      "transaction_rows": 88620
+    },
+    {
+      "product_type": "Hat/beanie",
+      "transaction_rows": 87808
+    },
+    {
+      "product_type": "Underwear body",
+      "transaction_rows": 85340
+    },
+    {
+      "product_type": "Heeled sandals",
+      "transaction_rows": 62683
+    },
+    {
+      "product_type": "Ballerinas",
+      "transaction_rows": 49278
+    },
+    {
+      "product_type": "Night gown",
+      "transaction_rows": 47447
+    },
+    {
+      "product_type": "Flat shoe",
+      "transaction_rows": 47153
+    },
+    {
+      "product_type": "Hair ties",
+      "transaction_rows": 45575
+    },
+    {
+      "product_type": "Hair string",
+      "transaction_rows": 44103
+    },
+    {
+      "product_type": "Sarong",
+      "transaction_rows": 43390
+    },
+    {
+      "product_type": "Hair clip",
+      "transaction_rows": 40064
+    },
+    {
+      "product_type": "Garment Set",
+      "transaction_rows": 39691
+    },
+    {
+      "product_type": "Wedge",
+      "transaction_rows": 38660
+    },
+    {
+      "product_type": "Ring",
+      "transaction_rows": 37367
+    },
+    {
+      "product_type": "Dungarees",
+      "transaction_rows": 35118
+    },
+    {
+      "product_type": "Gloves",
+      "transaction_rows": 35052
+    },
+    {
+      "product_type": "Robe",
+      "transaction_rows": 34955
+    },
+    {
+      "product_type": "Pumps",
+      "transaction_rows": 32583
+    },
+    {
+      "product_type": "Cap/peaked",
+      "transaction_rows": 31112
+    },
+    {
+      "product_type": "Other shoe",
+      "transaction_rows": 27014
+    },
+    {
+      "product_type": "Hat/brim",
+      "transaction_rows": 26962
+    },
+    {
+      "product_type": "Slippers",
+      "transaction_rows": 23557
+    },
+    {
+      "product_type": "Flip flop",
+      "transaction_rows": 21305
+    },
+    {
+      "product_type": "Swimwear set",
+      "transaction_rows": 19127
+    },
+    {
+      "product_type": "Pyjama jumpsuit/playsuit",
+      "transaction_rows": 12724
+    },
+    {
+      "product_type": "Underwear set",
+      "transaction_rows": 12531
+    },
+    {
+      "product_type": "Outdoor Waistcoat",
+      "transaction_rows": 10371
+    },
+    {
+      "product_type": "Bracelet",
+      "transaction_rows": 10268
+    },
+    {
+      "product_type": "Earrings",
+      "transaction_rows": 10006
+    },
+    {
+      "product_type": "Costumes",
+      "transaction_rows": 9665
+    },
+    {
+      "product_type": "Kids Underwear top",
+      "transaction_rows": 9218
+    },
+    {
+      "product_type": "Underdress",
+      "transaction_rows": 8694
+    },
+    {
+      "product_type": "Outdoor trousers",
+      "transaction_rows": 7951
+    },
+    {
+      "product_type": "Heels",
+      "transaction_rows": 6952
+    },
+    {
+      "product_type": "Watch",
+      "transaction_rows": 6531
+    },
+    {
+      "product_type": "Tie",
+      "transaction_rows": 6460
+    },
+    {
+      "product_type": "Nipple covers",
+      "transaction_rows": 6261
+    },
+    {
+      "product_type": "Tailored Waistcoat",
+      "transaction_rows": 5754
+    },
+    {
+      "product_type": "Umbrella",
+      "transaction_rows": 5050
+    },
+    {
+      "product_type": "Beanie",
+      "transaction_rows": 4923
+    },
+    {
+      "product_type": "Wallet",
+      "transaction_rows": 4756
+    },
+    {
+      "product_type": "Dog Wear",
+      "transaction_rows": 3554
+    },
+    {
+      "product_type": "Hairband",
+      "transaction_rows": 2801
+    },
+    {
+      "product_type": "Tote bag",
+      "transaction_rows": 2754
+    },
+    {
+      "product_type": "Underwear corset",
+      "transaction_rows": 2703
+    },
+    {
+      "product_type": "Bootie",
+      "transaction_rows": 2641
+    },
+    {
+      "product_type": "Waterbottle",
+      "transaction_rows": 2173
+    },
+    {
+      "product_type": "Braces",
+      "transaction_rows": 2088
+    },
+    {
+      "product_type": "Bucket hat",
+      "transaction_rows": 2066
+    },
+    {
+      "product_type": "Outdoor overall",
+      "transaction_rows": 1891
+    },
+    {
+      "product_type": "Mobile case",
+      "transaction_rows": 1835
+    },
+    {
+      "product_type": "Backpack",
+      "transaction_rows": 1731
+    },
+    {
+      "product_type": "Bra extender",
+      "transaction_rows": 1536
+    },
+    {
+      "product_type": "Cap",
+      "transaction_rows": 1526
+    },
+    {
+      "product_type": "Felt hat",
+      "transaction_rows": 1486
+    },
+    {
+      "product_type": "Straw hat",
+      "transaction_rows": 1424
+    },
+    {
+      "product_type": "Fine cosmetics",
+      "transaction_rows": 1400
+    },
+    {
+      "product_type": "Weekend/Gym bag",
+      "transaction_rows": 1398
+    },
+    {
+      "product_type": "Soft Toys",
+      "transaction_rows": 1388
+    },
+    {
+      "product_type": "Long John",
+      "transaction_rows": 1198
+    },
+    {
+      "product_type": "Flat shoes",
+      "transaction_rows": 1111
+    },
+    {
+      "product_type": "Alice band",
+      "transaction_rows": 1061
+    },
+    {
+      "product_type": "Cross-body bag",
+      "transaction_rows": 909
+    },
+    {
+      "product_type": "Side table",
+      "transaction_rows": 533
+    },
+    {
+      "product_type": "Shoulder bag",
+      "transaction_rows": 505
+    },
+    {
+      "product_type": "Sleeping sack",
+      "transaction_rows": 478
+    },
+    {
+      "product_type": "Leg warmers",
+      "transaction_rows": 322
+    },
+    {
+      "product_type": "Swimwear top",
+      "transaction_rows": 319
+    },
+    {
+      "product_type": "Giftbox",
+      "transaction_rows": 283
+    },
+    {
+      "product_type": "Dog wear",
+      "transaction_rows": 265
+    },
+    {
+      "product_type": "Wireless earphone case",
+      "transaction_rows": 265
+    },
+    {
+      "product_type": "Marker pen",
+      "transaction_rows": 229
+    },
+    {
+      "product_type": "Baby Bib",
+      "transaction_rows": 170
+    },
+    {
+      "product_type": "Headband",
+      "transaction_rows": 154
+    },
+    {
+      "product_type": "Keychain",
+      "transaction_rows": 123
+    },
+    {
+      "product_type": "Sewing kit",
+      "transaction_rows": 105
+    },
+    {
+      "product_type": "Chem. cosmetics",
+      "transaction_rows": 100
+    },
+    {
+      "product_type": "Sleep Bag",
+      "transaction_rows": 81
+    },
+    {
+      "product_type": "Zipper head",
+      "transaction_rows": 64
+    },
+    {
+      "product_type": "Accessories set",
+      "transaction_rows": 49
+    },
+    {
+      "product_type": "Moccasins",
+      "transaction_rows": 41
+    },
+    {
+      "product_type": "Stain remover spray",
+      "transaction_rows": 36
+    },
+    {
+      "product_type": "Washing bag",
+      "transaction_rows": 35
+    },
+    {
+      "product_type": "Wood balls",
+      "transaction_rows": 35
+    },
+    {
+      "product_type": "Blanket",
+      "transaction_rows": 28
+    },
+    {
+      "product_type": "Cushion",
+      "transaction_rows": 26
+    },
+    {
+      "product_type": "Eyeglasses",
+      "transaction_rows": 25
+    },
+    {
+      "product_type": "Towel",
+      "transaction_rows": 20
+    },
+    {
+      "product_type": "Bumbag",
+      "transaction_rows": 16
+    },
+    {
+      "product_type": "Toy",
+      "transaction_rows": 5
+    },
+    {
+      "product_type": "Clothing mist",
+      "transaction_rows": 4
+    }
+  ],
+  "channels": [
+    {
+      "sales_channel_id": "1",
+      "transaction_rows": 9408462
+    },
+    {
+      "sales_channel_id": "2",
+      "transaction_rows": 22379862
+    }
+  ],
+  "bands": [
+    {
+      "purchase_days_band": "1",
+      "customers": 447973
+    },
+    {
+      "purchase_days_band": "2",
+      "customers": 183116
+    },
+    {
+      "purchase_days_band": "3-5",
+      "customers": 262425
+    },
+    {
+      "purchase_days_band": "6+",
+      "customers": 468767
+    }
+  ],
+  "source": "https://huggingface.co/datasets/microsoft/hnm-search-data",
+  "revision": "ac68fe6c5372c7f0bbfe0b7a6510f9e17addc81f"
+}
