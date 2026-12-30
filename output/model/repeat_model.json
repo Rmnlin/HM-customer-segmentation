@@ -1,0 +1,62 @@
+{
+  "train": {
+    "cutoff": "2020-03-22",
+    "customers": 1185684,
+    "return_pct": 35.0
+  },
+  "test": {
+    "cutoff": "2020-06-22",
+    "customers": 1288096,
+    "return_pct": 35.4
+  },
+  "top_n": 295380,
+  "models": {
+    "rfm_segments": {
+      "auc": 0.812,
+      "brier": 0.1627,
+      "top_return_pct": 75.5,
+      "top_share_of_returners_pct": 48.9
+    },
+    "logistic_regression": {
+      "auc": 0.8348,
+      "brier": 0.1534,
+      "top_return_pct": 77.5,
+      "top_share_of_returners_pct": 50.2
+    },
+    "lightgbm": {
+      "auc": 0.8389,
+      "brier": 0.1518,
+      "top_return_pct": 77.8,
+      "top_share_of_returners_pct": 50.4
+    },
+    "logistic_rfm_only": {
+      "auc": 0.837,
+      "brier": 0.153,
+      "top_return_pct": 77.4,
+      "top_share_of_returners_pct": 50.1
+    },
+    "lightgbm_rfm_only": {
+      "auc": 0.8387,
+      "brier": 0.1518,
+      "top_return_pct": 77.8,
+      "top_share_of_returners_pct": 50.4
+    }
+  },
+  "lightgbm_importance_auc_drop": {
+    "purchase_days": 0.1334,
+    "recency_days": 0.0865,
+    "items": 0.0047,
+    "age": 0.0036,
+    "spend": 0.0026,
+    "tenure_days": 0.0006,
+    "share_garment_upper_body": 0.0004,
+    "share_underwear": 0.0004,
+    "share_garment_lower_body": 0.0004,
+    "purchase_days_90d": 0.0003,
+    "share_accessories": 0.0002,
+    "share_garment_full_body": 0.0002,
+    "share_swimwear": -0.0,
+    "spend_90d": -0.0001,
+    "channel2_share": -0.0012
+  }
+}

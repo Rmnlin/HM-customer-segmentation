@@ -124,6 +124,36 @@ This value is for ranking segments. It is not lifetime revenue or profit, becaus
 
 Every other cohort is shown. September 2020 has data only up to the 22nd. For cohorts from September 2019 onward, the last cell in the chart is that month, so it is lower than a full month would be.
 
+## 5. Repeat Purchase Model
+
+This is a check on RFM: can a model rank customers who will buy again better than the six segments?
+
+- **Target:** whether an existing customer buys again in the next 92 days
+- **Train:** data up to 22 Mar 2020, outcome from 23 Mar to 22 Jun 2020
+- **Test:** data up to 22 Jun 2020, outcome from 23 Jun to 22 Sep 2020
+- **Inputs:** either R, F, M only, or 15 features (R, F, M, recent activity, items, channel code, age and product groups)
+- Settings are fixed in advance and nothing is tuned on the test period
+
+"Top group return rate" takes the highest-scored customers, as many as there are Champions, and shows the share who bought again.
+
+| Method | Top group return rate | AUC | Brier score (lower is better) |
+|---|---:|---:|---:|
+| RFM six segments | 75.5% | 0.812 | 0.163 |
+| Logistic regression (R, F, M) | 77.4% | 0.837 | 0.153 |
+| Logistic regression (15 features) | 77.5% | 0.835 | 0.153 |
+| LightGBM (R, F, M) | 77.8% | 0.839 | 0.152 |
+| LightGBM (15 features) | 77.8% | 0.839 | 0.152 |
+
+![Return rate among the highest-scored customers, by method](output/model/model_compare.png)
+
+The chart shows the return rate when the top 10% to 100% of customers are selected. The models' lead is largest when only a few customers are selected (about 89% against 76% at 10%) and almost gone from 50% upward. The extra features add little beyond R, F and M.
+
+![Feature importance in the 15-feature LightGBM model](output/model/feature_importance.png)
+
+The number of purchase days matters most, followed by days since the last purchase.
+
+The model predicts who is likely to buy again. It does not predict how much they will spend or whether a campaign would change their behaviour. It was tested on one period only, and both outcome windows fall in 2020, during the COVID-19 pandemic. The results are in [`output/model/repeat_model.json`](output/model/repeat_model.json).
+
 ## Limitations
 
 - The dataset has no country column, so it does not represent Thai customers.
@@ -134,7 +164,7 @@ Every other cohort is shown. September 2020 has data only up to the 22nd. For co
 
 Raw data is not in this repository. Download `articles.csv`, `customers.csv` and `transactions_train.csv` from the [Microsoft mirror](https://huggingface.co/datasets/microsoft/hnm-search-data/tree/ac68fe6c5372c7f0bbfe0b7a6510f9e17addc81f/data/raw) and place them in `data/raw/`. The original is on [Kaggle](https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/data).
 
-Requires Python 3.11 or later.
+Requires Python 3.12 or later.
 
 ```bash
 python -m venv .venv
@@ -144,4 +174,5 @@ python -m venv .venv
 .venv/Scripts/python scripts/rfm_numbers.py
 .venv/Scripts/python scripts/eda_charts_p26.py
 .venv/Scripts/python scripts/rfm_holdout_chart.py
+.venv/Scripts/python scripts/repeat_model.py
 ```
