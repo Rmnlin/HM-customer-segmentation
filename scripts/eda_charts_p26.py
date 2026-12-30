@@ -1,4 +1,5 @@
 import csv
+import json
 import os
 from pathlib import Path
 
@@ -40,14 +41,15 @@ def save(f, name):
 gap = [(int(r['gap_days']), int(r['customers'])) for r in read('gap_histogram')]
 bins = {}
 for d, n in gap:
-    if d <= 180:
+    if d <= 182:  # 26 full weeks, so the last bar is not a partial one
         bins[(d - 1) // 7] = bins.get((d - 1) // 7, 0) + n
 f, ax = fig()
 xs = sorted(bins)
 ax.bar([x * 7 + 3.5 for x in xs], [bins[x] / 1000 for x in xs], width=6.4, color=RED)
-ax.axvline(44, color=INK, lw=2.5, ls='--')
-ax.text(47, max(bins.values()) / 1000 * 0.92, 'มัธยฐาน 44 วัน', fontsize=24, color=INK, weight='bold')
-ax.set_xlim(0, 180)
+median = json.loads((NUM / 'numbers.json').read_text(encoding='utf-8'))['gap_first_to_second_day']['median_gap_days']
+ax.axvline(median, color=INK, lw=2.5, ls='--')
+ax.text(median + 3, max(bins.values()) / 1000 * 0.92, f'มัธยฐาน {median:.0f} วัน', fontsize=24, color=INK, weight='bold')
+ax.set_xlim(0, 182)
 ax.set_xlabel('วันจากวันซื้อแรกถึงวันซื้อที่ 2')
 ax.set_ylabel('ลูกค้า (พันคน)')
 save(f, 'p26_1_gap_hist.png')

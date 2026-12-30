@@ -35,7 +35,7 @@ right.set_xlim(0, 78)
 right.legend(frameon=False, loc='lower right')
 
 fig.suptitle('ผล RFM ในช่วงทดสอบ 23 มิ.ย. – 22 ก.ย. 2020', fontsize=16, fontweight='bold')
-fig.text(0.01, 0.01, f'แบ่งกลุ่มจากข้อมูลถึง 22 มิ.ย. 2020 | ฐานลูกค้า {total:,} คน | ยอดซื้อคือผลรวม price ไม่ใช่สกุลเงิน',
+fig.text(0.01, 0.01, f'แบ่งกลุ่มจากข้อมูลถึง 22 มิ.ย. 2020 | ฐานลูกค้าเดิม {total:,} คน (ไม่รวมลูกค้าใหม่) | ยอดซื้อคือผลรวม price ไม่ใช่สกุลเงิน',
          fontsize=10, color='#536173')
 fig.tight_layout(rect=(0, 0.04, 1, 0.95))
 fig.savefig(ROOT / 'output/rfm_charts/rfm_holdout.png', dpi=150)

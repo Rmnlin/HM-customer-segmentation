@@ -74,7 +74,7 @@ segment_table('seg_full', '2020-09-22', '2020-09-23')
 segment_table('seg_hold', '2020-06-22', '2020-06-23')
 res['full_counts'] = by_seg(rows('SELECT segment, count(*) n FROM seg_full GROUP BY 1'))
 
-# Holdout: return within the 90-day evaluation window and spend in it.
+# Holdout: return within the 92-day evaluation window and spend in it.
 db.execute("""
   CREATE OR REPLACE TABLE fut AS
   SELECT customer_id, count(DISTINCT t_dat) AS fdays, sum(price) AS fval
@@ -174,10 +174,10 @@ save(f, 'p31_2_types.png')
 
 f, ax = fig()
 x = range(len(ORDER))
-cnt = {r['segment']: r['n'] for r in res['full_counts']}
+cnt = {r['segment']: r['customers'] for r in hold}  # same base as the value bars
 total = sum(cnt.values())
 ax.bar([i - 0.2 for i in x], [100 * cnt[s] / total for s in ORDER], 0.4, color=GREY, label='% คน')
-ax.bar([i + 0.2 for i in x], [r['value_share_pct'] for r in hold], 0.4, color=RED, label='% มูลค่า 90 วัน')
+ax.bar([i + 0.2 for i in x], [r['value_share_pct'] for r in hold], 0.4, color=RED, label='% มูลค่า 92 วัน')
 ax.set_xticks(list(x), ['Champ', 'At risk', 'Loyal', 'New', 'Middle', 'Hiber'], fontsize=16)
 ax.legend(frameon=False, fontsize=16)
 save(f, 'p31_3_people_vs_value.png')

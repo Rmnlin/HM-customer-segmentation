@@ -41,7 +41,7 @@ Trousers rank first, at 13.3% of purchased-item rows.
 ### Time from first to second purchase day
 ![Days from first to second purchase day](output/eda_deep_dive/p26_1_gap_hist.png)
 
-The median is 44 days, among customers who have a second purchase day (the chart shows up to 180 days).
+The median is 44 days, among customers who have a second purchase day (the chart shows up to 182 days, or 26 weeks).
 
 | Within | Share who returned |
 |---|---:|
@@ -84,9 +84,14 @@ Prices are in the dataset's own units; the currency is unknown.
 
 Customers are scored 1–5 and grouped into six segments. The rules are in [`scripts/rfm_numbers.py`](scripts/rfm_numbers.py).
 
-For the holdout test, segments are built from data up to 22 Jun 2020 and evaluated on 23 Jun – 22 Sep 2020.
+Two points about these rules:
 
-| Segment | Customers | Returned | Share of holdout spend |
+- Scores are equal-sized fifths, so customers with the same value can get different scores (ties are split by customer ID). For example, customers with two purchase days fall in both F=2 and F=3.
+- "At risk high-value" uses only R ≤ 2 and F ≥ 4. It has no M condition, so "high-value" here means frequent in the past.
+
+For the holdout test, segments are built from data up to 22 Jun 2020 and evaluated on 23 Jun – 22 Sep 2020 (92 days). Customers whose first purchase was after 22 Jun 2020 have no segment, so they are not in the table. There are 74,185 of them, with 8.3% of all spend in that period. The spend shares below are shares of spend by existing customers only.
+
+| Segment | Customers | Returned | Share of existing-customer spend |
 |---|---:|---:|---:|
 | Champions | 295,380 | 75.5% | 64.9% |
 | Loyal / active | 297,377 | 45.3% | 21.2% |
@@ -97,11 +102,11 @@ For the holdout test, segments are built from data up to 22 Jun 2020 and evaluat
 
 ![RFM holdout results: return rate, and share of customers vs share of spend](output/rfm_charts/rfm_holdout.png)
 
-Champions are 22.9% of customers but account for 64.9% of spend in the holdout period.
+Champions are 22.9% of customers but account for 64.9% of existing-customer spend in the holdout period (59.6% of all spend).
 
-### CLV proxy (value over the next 90 days)
+### CLV proxy (value over the next 92 days)
 
-| Segment | Share of spend | Average per customer (price) |
+| Segment | Share of existing-customer spend | Average per customer (price) |
 |---|---:|---:|
 | Champions | 64.9% | 0.213 |
 | Loyal / active | 21.2% | 0.069 |
@@ -110,14 +115,14 @@ Champions are 22.9% of customers but account for 64.9% of spend in the holdout p
 | Middle | 4.2% | 0.021 |
 | Hibernating | 3.2% | 0.009 |
 
-Champions and Loyal / active together account for 86.1% of spend between 23 Jun and 22 Sep 2020. Averages include every customer in the segment, including those who did not return.
+Champions and Loyal / active together account for 86.1% of existing-customer spend between 23 Jun and 22 Sep 2020 (79.0% of all spend). Averages include every customer in the segment, including those who did not return.
 
 This value is for ranking segments. It is not lifetime revenue or profit, because the data has no cost or currency.
 
 ### Monthly cohorts
 ![Monthly cohort retention](output/rfm_charts/p31_4_cohort.png)
 
-Every other cohort is shown. September 2020 has data only up to the 22nd, so the last cell of each row is lower than a full month would be.
+Every other cohort is shown. September 2020 has data only up to the 22nd. For cohorts from September 2019 onward, the last cell in the chart is that month, so it is lower than a full month would be.
 
 ## Limitations
 
